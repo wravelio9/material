@@ -13,7 +13,7 @@ const links: NavLink[] = [
 </script>
 
 <template>
-    <div id="navbar">
+    <div id="navbar" style="text-align: center">
         <div id="navbar-content">
             <!-- <img src="" alt="Muka gw disini" > -->
             <h1>Gui's Notes</h1>
