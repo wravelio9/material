@@ -1,6 +1,6 @@
-<script setup>
+<script setup lang="ts">
 import LinkCard from '../components/LinkCard.vue'
-import { materials } from '../data/links.js'
+import { materials } from '../data/links'
 </script>
 
 <template>

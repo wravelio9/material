@@ -1,6 +1,6 @@
-<script setup>
+<script setup lang="ts">
 import LinkCard from '../components/LinkCard.vue'
-import { bankSoal } from '../data/links.js'
+import { bankSoal } from '../data/links'
 </script>
 
 <template>

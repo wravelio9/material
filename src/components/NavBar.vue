@@ -1,5 +1,10 @@
-<script setup>
-const links = [
+<script setup lang="ts">
+interface NavLink {
+    to: string
+    label: string
+}
+
+const links: NavLink[] = [
     { to: '/', label: 'Home' },
     { to: '/material', label: 'Material' },
     { to: '/banksoal', label: 'Bank Soal' },

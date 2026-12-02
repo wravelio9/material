@@ -1,4 +1,14 @@
-export const materials = [
+export interface LinkItem {
+    label: string
+    url: string
+}
+
+export interface LinkGroup {
+    title: string
+    links: LinkItem[]
+}
+
+export const materials: LinkGroup[] = [
     {
         title: 'Mathematics Olimpiad',
         links: [
@@ -47,7 +57,7 @@ export const materials = [
     },
 ]
 
-export const bankSoal = [
+export const bankSoal: LinkGroup[] = [
     {
         title: 'Mathematics',
         links: [

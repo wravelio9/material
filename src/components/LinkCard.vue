@@ -1,8 +1,10 @@
-<script setup>
-defineProps({
-    title: { type: String, required: true },
-    links: { type: Array, required: true }, // [{ label, url }]
-})
+<script setup lang="ts">
+import type { LinkItem } from '../data/links'
+
+defineProps<{
+    title: string
+    links: LinkItem[]
+}>()
 </script>
 
 <template>
